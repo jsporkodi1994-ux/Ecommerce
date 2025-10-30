@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>   
+    <style>
+        .main{background-color: #0AD6FF; display: flex; justify-content: space-between; 
+        align-items: center; padding: 15px 20px;}
+        .logo{font-size: 24px; font-weight: bold;color: white; text-decoration: none;}
+        .searchbar{display: flex; background-color: white;padding: 5px 15px; border-radius: 20px;}
+        .searchbar input { border: none;outline: none;background: transparent;}
+        .right{margin-left: 15px; color: black; text-decoration: none;}
+        .login,.signup{background-color: black;color: white;border-radius: 5px; padding: 8px 15px;}
+        .mainNav{background-color: white;padding: 10px 20px;align-items: center;}
+        .mainNav ul{ list-style: none;display: flex; margin: 0; padding: 0;}
+        .mainNav li a{color: black; text-decoration: none;padding: 0 15px;align-items: center;text-align: center;}
+        .mainNav li a:hover{color: #0AD6FF;}
+        .header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.navbar .nav-link {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.hero-section { background-color: #168599;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 100px;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.cta-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.shop-now {
+    background-color: #00bcd4;
+    color: #fff;
+}
+
+.explore-now {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+ .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .product-card {
+            background-color: #e0f7fa;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 250px;
+        }
+        
+        .product-image {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            margin: 10px 0;
+            font-size: 1.2em;
+        }
+        
+        .rating {
+            color: #ffc107;
+            font-size: 1.2em;
+            margin: 5px 0;
+        }
+        
+        .price {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #333;
+            margin: 10px 0;
+        }
+        
+        .add-to-cart {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+        }
+        
+        .add-to-cart:hover {
+            background-color: #0056b3;}
+
+.container1 {text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .customer-reviews-section {
+            background-color: #e0f7fa;
+            padding: 40px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .customer-reviews-section h2 {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .reviews-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .review-card {
+            background-color: #00bcd4;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid white;
+            object-fit: cover;
+        }
+
+        .reviewer-name {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .rating {
+            color: gold;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .review-text {
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        .choose{text-align: center;}
+       /* Define the animation */
+@keyframes slideInRight {
+    0% {
+        transform: translateX(-100%); /* Start off-screen to the left */
+    }
+    100% {
+        transform: translateX(0); /* End at its natural position */
+    }
+}
+
+.animation-container {
+    width: 100%;
+    overflow: hidden; /* This hides the image when it's off-screen */
+}
+
+.animated-image {
+    width: 200px;
+    height: auto;
+    display: block; /* Ensures the image takes up its own line */
+    animation-name: slideInRight;
+    animation-duration: 2s; /* The animation will take 2 seconds */
+    animation-iteration-count: infinite; /* The animation will loop forever */
+    animation-timing-function: ease-in-out; /* Smooth start and end to the animation */
+    animation-direction: alternate; /* Moves the image back and forth */
+}
+.column {
+  float: left;
+  width: 30%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+        
+</style>
+</head>
+<body>
+    <header class="main">
+        <div class="left">
+            <img src="logo.PNG" class="logo">
+        </div>
+        <div class="center">
+            <form class="searchbar">
+                <input type="text" placeholder="search">
+                <i class="fas fa-search"></i>
+            </form>
+        </div>
+        <div class="right">
+            <a href="#" class="login">Login</a>
+            <a href="#" class="signup">Sign Up</a>
+            <a href="cart.html" class="cart"><i class="bi bi-cart"></i>
+            </a>
+            <a href="#" class="notification"><i class="fa fa-bell"></i></a>
+        </div>
+    </header>
+    <nav class="mainNav">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+             <li><a href="categories.html">Categories</a></li>
+             <li><a href="support.html">Support</a>
+            </li>
+        </ul>
+    </nav>
+    <main class="hero-section">
+        <div class="hero-content">
+          <h1>Upgrade Your Tech Life</h1>
+            <h2>Top Deals on Smartphones Laptops Smartwatches & More</h2>
+            <p>Discover the best deals on smartphones, laptops, smartwatches, and accessories – all in one place. Whether you're upgrading your work setup or staying ahead with the latest gadgets, ElectroMart has you covered with unbeatable prices and trusted brands.</p>
+            <div class="cta-buttons">
+                <a href="categories.html" class="btn shop-now">Shop Now</a>
+                <a href="categories.html" class="btn explore-now">Explore Now</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="Mobile combo set.png" alt="Tech devices: smartphone, laptop, and smartwatch">
+          
+        </div>
+    </main>
+    <h2 style="text-align: center;font-size: 40px;">Electro Mart Upcoming Arrivals</h2>
+   <section>
+    <div class="animated-container">
+        <div class="row">
+            <div class="column">
+        <img src="Frame 85.png" alt="An animated image" class="animated-image">
+        </div>
+        <div class="column">
+        <img src="head band.png" alt="An animated image" class="animated-image">
+        </div>
+        <div class="column">
+        <img src="Frame 95.png" alt="An animated image" class="animated-image">
+            </div>
+            </div>
+    </div>
+
+       
+  </section>
+
+   <div class="container">
+        <div class="product-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <img src="Iphone 2.png" alt="Apple Watch" class="product-image">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <img src="Iphone 2.png" alt="Apple Watch" class="product-image">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <img src="Iphone 2.png" alt="Apple Watch" class="product-image">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            
+            <!-- Product Card 4 -->
+              <div class="product-card">
+                <img src="Smart Watch.png" alt="Apple Watch" class="product-image">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            
+            <!-- Product Card 5 -->
+            <div class="product-card">
+                <img src="Smart Watch.png" alt="Apple Watch" class="product-image">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            <!-- Product Card 6 -->
+             <div class="product-card">
+                <img src="Smart Watch.png" alt="Apple Watch" class="product-image">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            
+            <!-- Product Card 7 -->
+            <div class="product-card">
+                <img src="Iphone 1.png" alt="Apple Watch" class="product-image">
+                <h3>Smart Phone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            <!-- Product Card 8 -->
+             <div class="product-card">
+                <img src="Laptob.png" alt="Apple Watch" class="product-image">
+                <h3>Mac book</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            
+            <!-- Product Card 9 -->
+            <div class="product-card">
+                <img src="Accessories.png" alt="Apple Watch" class="product-image">
+                <h3>Accessories</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            <!-- Product Card 10 -->
+            <div class="product-card">
+                <img src="Smart Watch.png" alt="Smart phone" class="product-image">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+
+            <!-- Product Card 11 -->
+            <div class="product-card">
+                <img src="Iphone 2.png" alt="Mac Book" class="product-image">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+            
+            <!-- Product Card 12 -->
+            <div class="product-card">
+                <img src="Mobile combo set.png" alt="Accessories" class="product-image">
+                <h3>Combo set</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Add to cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="choose">
+        <h2>Why choose ElectroMart?</h2>
+        <div class="why">
+            <img src="front.PNG" alt="why">
+        </div>
+    </div>
+    <div class="container1">
+        <h2 style="text-align: center;">Customer Reviews</h2>
+        <section class="customer-reviews-section">
+            
+            <div class="reviews-container">
+                <!-- Review Card 1 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="image user profile 2.png" alt="Aman p" class="profile-pic">
+                        <span class="reviewer-name">Aman p</span>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">best shipping and customer service</p>
+                </div>
+                
+                <!-- Review Card 2 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="image user profile 2.png" alt="Aman p" class="profile-pic">
+                        <span class="reviewer-name">Aman p</span>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">best shipping and customer service</p>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="image user profile 2.png" alt="Aman p" class="profile-pic">
+                        <span class="reviewer-name">Aman p</span>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">best shipping and customer service</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+    <div id="footer-placeholder"></div>
+    <script>
+        // A reusable function to fetch and insert HTML
+function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+
+includeHTML('footer.html', 'footer-placeholder');
+
+    </script>
+</body>
+</html>

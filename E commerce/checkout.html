@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 20px;
+}
+
+.checkout-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.form-row {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.input-text {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.address-row .input-text {
+    flex: 1;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    padding-left: 30px;
+}
+
+.radio-label input {
+    display: none;
+}
+
+.custom-radio {
+    position: absolute;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    background-color: #eee;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+.radio-label input:checked ~ .custom-radio {
+    background-color: #00bfff; /* Cyan-blue color */
+    border-color: #00bfff;
+}
+
+.radio-label p {
+    font-size: 0.9em;
+    color: #888;
+    margin-left: 5px;
+}
+
+.card-details {
+    margin-top: 15px;
+}
+
+.promo-code-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.promo-input {
+    flex-grow: 1;
+}
+
+.btn-apply {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.summary {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-bottom: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.summary-item.total {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.btn-place-order {
+    width: 100%;
+    padding: 15px;
+    background-color: #00bfff; /* Cyan-blue color */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-place-order:hover {
+    background-color: #00a2e0;
+}
+
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+    <div class="checkout-container">
+    <form>
+        <section class="shipping-info">
+            <h2>Shipping Information</h2>
+            
+            <div class="form-row  ">
+                <input type="text" placeholder="Full name" class="input-text">
+                <input type="text" placeholder="Amjath althaf" class="input-text">
+                <input type="text" placeholder="Address" class="input-text">
+                <input type="text" placeholder="City" class="input-text">
+                <input type="text" placeholder="ZIP code" class="input-text">
+                <input type="text" placeholder="State" class="input-text">
+            </div>
+        </section>
+
+        <section class="shipping-method">
+            <h2>Shipping Method</h2><br>
+            <div class="radio-group">
+                <label class="radio-label">
+                    <input type="radio" name="shipping" value="standard" checked>
+                    <span class="custom-radio"></span>
+                    Standard Shipping<br>
+                    <p class="radio-description">3-7 business days</p>
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="shipping" value="express">
+                    <span class="custom-radio"></span>
+                    Express Shipping<br>
+                    <p class="radio-description">1-7 business days</p>
+                </label>
+            </div>
+        </section>
+
+        <section class="payment-info">
+            <h2>Payment Information</h2>
+            <div class="radio-group">
+                <label class="radio-label">
+                    <input type="radio" name="payment" value="credit_card" checked>
+                    <span class="custom-radio"></span>
+                    Credit Card
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="payment" value="paypal">
+                    <span class="custom-radio"></span>
+                    PayPal
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="payment" value="google_pay">
+                    <span class="custom-radio"></span>
+                    Google Pay
+                </label>
+            </div>
+            <div class="form-row card-details">
+                <input type="text" placeholder="Card number" class="input-text card-number-input">
+                <input type="text" placeholder="Expiration date/CVV" class="input-text cvv-input">
+            </div>
+        </section>
+
+        <section class="order-review">
+            <h2>Order Review</h2>
+            <div class="promo-code-section">
+                <input type="text" placeholder="Promo Code" class="input-text promo-input">
+                <button type="button" class="btn-apply">Apply</button>
+            </div>
+            <div class="summary">
+                <div class="summary-item">
+                    <span>Subtotal</span>
+                    <span>$899</span>
+                </div>
+                <div class="summary-item">
+                    <span>Shipping</span>
+                    <span>$5</span>
+                </div>
+                <div class="summary-item total">
+                    <span>Total</span>
+                    <span>$904</span>
+                </div>
+            </div>
+            <a href="place.html" class="btn-place-order">Place order</a>
+        </section>
+        </form>
+        </div>
+
+        <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

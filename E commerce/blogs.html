@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{ display: flex; gap: 20px; padding:20px;}
+        .main-content{flex:2;}
+        .left{flex:1;}
+        .right{flex:3;}
+        .column {
+  float: left;
+  width: 30%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+
+        @media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <h2 style="text-align: center;">BLOG CARDS</h2>
+    <div class="row">
+        <div class="column">
+    <aside class="left">
+            <div class="left1">
+                <h3>Popular Posts</h3>
+                <p>Upcoming Flagship Phones</p>
+                <p>How to Extend your laptop's Battery Life</p>
+                <p>Smart Home Devices Worth Investing In</p>
+            </div>
+            <div class="left1">
+                <h3>Categories</h3>
+                <p>Smartphones</p>
+                <p>Laptops</p>
+                <p>Wearables</p>
+                <p>Home Appliances</p>
+            </div>
+        </aside>
+        </div>
+        <div class="column">
+    <div class="container">
+        <div class="main-content">
+            <img src="Mobile combo set.png" alt="mobile combo set" width="200px">
+            <h3>[Category] Laptops</h3>
+            <p>Title: Laptop Buying Guide: Key Features to Consider</p>
+            <p>Snippet: From Processor to battery -here's what matters.</p>
+        </div>
+    </div>
+    </div>
+    <div class="column">
+        <aside class="right">
+            <h3>[Category]Gaming</h3>
+            <p>Exploring the latest gaming Consoles</p>
+            <p>Snippet: PS5 vsXbox vs Switch</p>
+        </aside>
+    </div>
+    </div>
+
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

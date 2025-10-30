@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+      <div class="header">
+        <h1 class="header-text">24/7 Customer Support</h1>
+        <span class="header-icon">?</span>
+    </div><br><br><br>
+
+    <div class="msg">
+        <p style="background-color: #168599;text-align: center; align-items: center;">Write a message
+            <a href="support.html"><img src="arrow.PNG"  alt="send">
+            </a>
+        </p>
+    </div>
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

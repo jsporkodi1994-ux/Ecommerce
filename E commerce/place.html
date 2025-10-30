@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .placeorder{align-items: center; text-align: center;}
+        .continue{background-color: #00bfff; color: white; border: 1px solid #00bfff; 
+        border-radius: 5px;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div class="placeorder">
+        <img src="tick.PNG" alt="right" >
+        <h2>Order Placed</h2>
+        <p>Your order has been placed successfully</p>
+        <p>Order #12345 has been confirmed</p>
+        <p><b>You will receive a confirmation email shortly</b></p>
+        <a href="categories.html" class="continue"> Continue Shopping</a>
+    </div>
+
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0f2f7;
+    padding: 15px 20px;
+    position: relative;
+}
+
+.header-text {
+    font-size: 20px;
+    font-weight: normal;
+    color: #333;
+    margin: 0;
+}
+
+.header-icon {
+    font-size: 20px;
+    color: #007bff;
+    margin-left: 10px;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.card {
+    background-color: #add8e6; /* A slightly darker light blue */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+h2 {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+.button{ background-color:#add8e6;border-radius: 5px;text-align: center;align-items: center;}
+.button a{border: 1px solid white;color: black;background-color: white; padding: 5px 10px; margin: 10px 20px;align-items: center;display: flex; text-align: center;
+text-decoration: none;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+      <div class="header">
+        <h1 class="header-text">24/7 Customer Support</h1>
+        <span class="header-icon">?</span>
+    </div><br><br><br>
+
+    <div class="card">
+        <h2>How may I help you?</h2>
+        <div class="button">
+            <a href="write.html">I need to return the item</a><br>
+            <a href="write.html">Get my bill or invoice</a><br>
+            <a href="write.html">Check warranty</a><br>
+            <a href="write.html">Something else</a><br>
+            <a href="#">Call Agent</a><br>
+        </div>
+    </div>
+
+
+
+    
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

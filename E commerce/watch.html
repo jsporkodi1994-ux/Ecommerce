@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f0f8ff; /* A light blue similar to the image */
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.left-column {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-box {
+    background-color: #e0f2ff; /* A lighter blue for the image background */
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 450px;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+}
+
+.right-column {
+    flex: 1.5;
+    padding: 20px;
+}
+
+.product-title {
+    font-size: 1.8em;
+    margin-bottom: 5px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    font-size: 1em;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.stars {
+    color: gold;
+    margin-right: 5px;
+    font-size: 1.2em;
+}
+
+.price {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.description {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.add-to-cart-btn,
+.buy-now-btn {
+    padding: 12px 25px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart-btn {
+    background-color: #fff;
+    color: #333;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.buy-now-btn {
+    background-color: #00bfff; /* Bright cyan-blue color */
+    color: #fff;
+    border-color: #00bfff;
+}
+
+.buy-now-btn:hover {
+    background-color: #00a2e0;
+}
+
+.details-section,
+.customer-reviews-section {
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details-title,
+.reviews-title {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.details-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.details-section li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.review-bars {
+    margin-top: 15px;
+}
+
+.bar-row {
+    height: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.blue-bar {
+    width: 80%; /* Placeholder width, can be adjusted */
+    height: 100%;
+    background-color: #00bfff;
+    border-radius: 5px;
+}
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <div class="container">
+    <div class="left-column">
+        <div class="image-box">
+            <img src="Smart Watch.png" alt="SmartFit Pro Watch" class="product-image">
+        </div>
+    </div>
+    <div class="right-column">
+        <h1 class="product-title">SmartFit Pro Watch</h1>
+        <div class="rating">
+            <span class="stars">★★★★★</span>
+            <span class="reviews">(4,500 reviews)</span>
+        </div>
+        <div class="price">$899</div>
+        <p class="description">
+            Track. Connect. Elevate. Stay ahead of your health and schedule with the SmartFit Pro Watch—a perfect fusion of style and functionality. Designed for modern lifestyles, this smartwatch helps you monitor your fitness, stay connected, and manage your day seamlessly from your wrist.
+        </p>
+        <div class="actions">
+            <a href="cart.html" class="add-to-cart-btn">Add to cart</a>
+            <a href="checkout.html" class="buy-now-btn">Buy now</a>
+        </div>
+    </div>
+</div>
+
+<div class="details-section">
+    <h2 class="details-title">Product Details - SmartFit Pro Watch</h2>
+    <ul>
+        <li>Track heart rate, sleep quality, steps, and calories burned with precision sensors</li>
+        <li>Instantly receive calls, texts, and app alerts with vibration feedback.</li>
+        <li>Enjoy up to 10 days on a single charge.</li>
+    </ul>
+</div>
+
+<div class="customer-reviews-section">
+    <h2 class="reviews-title">Customers Reviews</h2>
+    <div class="rating-summary">
+        <span class="stars">★★★★★</span>
+        <span class="reviews">(4,500 reviews)</span>
+    </div>
+    <div class="review-bars">
+        <div class="bar-row">
+            <div class="bar blue-bar"></div>
+        </div>
+        <div class="bar-row">
+            <div class="bar blue-bar"></div>
+        </div>
+        <div class="bar-row">
+            <div class="bar blue-bar"></div>
+        </div>
+        <div class="bar-row">
+            <div class="bar blue-bar"></div>
+        </div>
+        <div class="bar-row">
+            <div class="bar blue-bar"></div>
+        </div>
+    </div>
+</div>
+
+
+ <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+
+</body>
+</html>

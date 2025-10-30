@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .watch{border: 1px solid #add8e6; background-color: #add8e6; box-shadow: 2px #add8e6;}
+        .column{float: left; width: 30%;padding: 10px;}
+        .row:after{content: "";
+                display: table;
+            clear: both;}
+            .checkout-btn{border: 1px solid #0AD6FF; border-radius: 5px; color: white;background-color: #0AD6FF; padding: 5px 10px; margin: 10px 20px;text-decoration: none;}
+            .shopping-btn{border: 1px solid black; border-radius: 5px;padding: 5px 10px; margin: 10px 20px; color: black;text-decoration: none;}
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+
+    <div class="row">
+        <div class="column">
+            <h2>Carts</h2>
+            <a href="watch.html" class="watch"><img src="Smart Watch.png" alt="smart watch" height="300px">
+            </a>
+        </div>
+        <div class="column">
+            <h2 style="text-align: center;">Smart watch i10</h2><br>
+            <br>
+            <div class="container">
+                <div class="quantity-section">
+                    <span class="label">Quantity</span>
+                    <div class="quality-controls">
+                        <button class="control-btn">-</button>
+                        <button class="quantity-value">1</button>
+                        <button class="control-btn">-</button>
+                    </div>
+                </div><br>
+                <div class="total-section">
+                    <span class="label">Total</span>
+                    <span class="total-amount">$899</span>
+                </div><br><br>
+                <a href="checkout.html" class="checkout-btn">Checkout</a><br><br><br>
+                 <a href="home.html" class="shopping-btn">Continue Shopping</a>
+            </div>
+        </div>
+    </div>
+
+
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Document</title>
+    <style>
+         #checkboxList {
+            display: none; /* Initially hide the checkbox list */
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        #click{
+            cursor: pointer; /* Indicates it's clickable */
+            
+        }
+        main{ box-sizing: border-box; border: 1px solid white; box-shadow: 3px 3px;}
+        .column{ float:left; width: 20%; padding: 10px;background-color: #e0f7fa;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 250px;}
+        .row:after{ content: "";display: table;clear: both;}
+        .iphone,.laptops,.watch,.accessories{background-color: #0AD6FF;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <h2 style="text-align: center;">Product Categories</h2>
+    <main>
+        <div class="row">
+            <div class="column">
+     <p><i class="bi bi-filter"></i><span id="click">Filter</span></p>
+     <div id="checkboxlist">
+        <label><input type="checkbox" name="500" value="opt1">Rs.500 and Below</label>
+        <label><input type="checkbox" name="501" value="opt2">Rs.501 to 1000</label>
+        <label><input type="checkbox" name="500" value="opt3">Rs.1001 to 5000</label>
+        <label><input type="checkbox" name="500" value="opt4">Rs.7000 to 15000</label>
+     </div>
+     </div>
+     
+     <script>
+           const clickableWord = document.getElementById('click');
+    const checkboxList = document.getElementById('checkboxList');
+
+    click.addEventListener('click', () => {
+        if (checkboxList.style.display === 'none') {
+            checkboxList.style.display = 'block';
+        } else {
+            checkboxList.style.display = 'none';
+        }
+    });
+    </script>
+    <div class="column">
+    
+    <p><i class="fas fa-list"></i><span id="click1">Categories</span></p>
+     <div id="checkboxlist1">
+        <label><input type="checkbox" name="500" value="opt1">Mobiles</label>
+        <label><input type="checkbox" name="501" value="opt2">Laptops</label>
+        <label><input type="checkbox" name="500" value="opt3">4K TV</label>
+        <label><input type="checkbox" name="500" value="opt4">Head phones</label>
+     </div>
+     
+     <script>
+           const clickableWord1 = document.getElementById('click1');
+    const checkboxList1 = document.getElementById('checkboxList1');
+
+    click1.addEventListener('click1', () => {
+        if (checkboxList1.style.display === 'none') {
+            checkboxList1.style.display = 'block';
+        } else {
+            checkboxList1.style.display = 'none';
+        }
+    });
+    </script>
+    </div>
+    <div class="column">
+    <p><i class="fas fa-list"></i><span id="click2">Sort</span></p>
+     <div id="checkboxlist2">
+        <label><input type="radio" name="500" value="opt1">Decrease</label>
+        <label><input type="radio" name="501" value="opt2">Low to High</label>
+        <label><input type="radio" name="502" value="opt3">High to Low</label>
+        <label><input type="radio" name="503" value="opt4">Medium</label>
+     </div>
+     
+     <script>
+           const clickableWord2 = document.getElementById('click2');
+    const checkboxList2 = document.getElementById('checkboxList2');
+
+    click2.addEventListener('click2', () => {
+        if (checkboxList2.style.display === 'none') {
+            checkboxList2.style.display = 'block';
+        } else {
+            checkboxList2.style.display = 'none';
+        }
+    });
+    </script>
+    </div>
+    </div>
+    <div class="row">
+        <div class="column">
+            <img src="Laptob.png" alt="laptop" width="180px" height="200px">
+            <button type="submit">Laptops</button>
+        </div>
+        <div class="column">
+            <img src="Mobile combo set.png" alt="laptop" width="180px" height="200px">
+            <button type="submit">Smartphones</button>
+        </div>
+        <div class="column">
+            <img src="Smart Watch.png" alt="laptop" width="180px" height="200px" >
+            <button type="submit">Smartwatches</button>
+        </div>
+        <div class="column">
+            <img src="Accessories.png" alt="laptop" width="180px" height="200px" >
+            <button type="submit">Accessories</button>
+        </div> 
+    </div>
+    </main>
+    <div class="iphone">
+    <div class="row">
+        <div class="column">
+            <img src="Iphone 2.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Iphone 2.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Iphone 2.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Iphone 2.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>iphone</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+    </div></div>
+    <div class="laptops">
+    <div class="row">
+        <div class="column">
+            <img src="Laptob.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>MacBook air</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$1000</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Laptob.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>MacBook air</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$1000</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Laptob.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>MacBook air</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$1000</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Laptob.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>MacBook air</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$1000</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+    </div>
+    </div>
+    <div class="accessories">
+        <div class="row">
+        <div class="column">
+            <img src="Accessories.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Accessories</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Accessories.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Accessories</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Accessories.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Accessories</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+         <div class="column">
+            <img src="Accessories.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Accessories</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+    </div>
+    </div>
+    <div class="watch">
+        <div class="row">
+        <div class="column">
+            <img src="Smart Watch.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+        <div class="column">
+            <img src="Smart Watch.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+
+        <div class="column">
+            <img src="Smart Watch.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+
+        <div class="column">
+            <img src="Smart Watch.png" alt="Mac Book" class="product-image" width="180px" height="200px">
+                <h3>Apple Watch</h3>
+                <div class="rating">★★★★★</div>
+                <div class="price">$899</div>
+                <button class="add-to-cart">Buy Now</button>
+        </div>
+        </div></div>
+
+
+
+
+
+
+    <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

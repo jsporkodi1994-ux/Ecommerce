@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0f2f7;
+    padding: 15px 20px;
+    position: relative;
+}
+
+.header-text {
+    font-size: 20px;
+    font-weight: normal;
+    color: #333;
+    margin: 0;
+}
+
+.header-icon {
+    font-size: 20px;
+    color: #007bff;
+    margin-left: 10px;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.chat-button {
+    display: flex;
+    align-items: center;
+    background-color: #e0f2f7;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.chat-icon {
+    display: flex;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+.chat-icon svg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    color: #007bff;
+}
+
+.chat-icon svg:first-child {
+    transform: translate(-3px, -3px);
+}
+
+.chat-text {
+    font-size: 16px;
+    color: #333;
+}
+    </style>
+</head>
+<body>
+     <div id="header-placeholder"></div>
+
+      <div class="header">
+        <h1 class="header-text">24/7 Customer Support</h1>
+        <span class="header-icon">?</span>
+    </div>
+    <div class="container">
+        <div class="chat-button">
+            <div class="chat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+            </div>
+            <a href="chat.html" class="chat-text">Chat with us</a>
+        </div>
+    </div>
+
+
+
+     <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>
